@@ -1,34 +1,49 @@
-<h1 align="center">LnL Labs</h1>
 <p align="center">
-  Secure products for fintech, hiring, and the Cardano ecosystem.<br>
-  The engineering brand of RILUTA LIMITED. Founded by
-  <a href="https://github.com/leo42">Leandros Holleman</a>.
-</p>
-<p align="center">
-  <a href="https://lnllabs.io/">lnllabs.io</a> ·
-  <a href="mailto:leo@lnllabs.io">leo@lnllabs.io</a> ·
-  Cyprus
+  <img src="assets/banner.png" alt="LnL Labs. Hiring. Cooking. Keys. Pools." width="900">
 </p>
 
-## Building now
+# LnL Labs
 
-**GetBeezy.** Candidates publish a profile. Employers search by profession and unlock contact details with a credit. Greek and Greeklish spellings resolve to the same job. A company can register only when its VAT number matches the EU registry. The web app is Next.js. The API is Rust (Axum, SQLx) on Postgres. Contact details stay hidden until a credit is spent.
+We build products where a careless screen costs someone money, a key, or a dinner.
 
-**Clean Recipes.** A cook's app. Import a public recipe link, get a cleaned and scaled ingredient table, cook from one screen, and build a shopping list. The phone app is Expo. The recipe engine and API are TypeScript.
+The studio of [Leandros Holleman](https://github.com/leo42). RILUTA LIMITED, Cyprus.
 
-## Shipped
+<table>
+<tr>
+<td width="300">
+<img src="assets/clean-recipes-cook.png" alt="The Clean Recipes cook screen." width="280">
+</td>
+<td>
 
-| Project | What it is |
+### Clean Recipes
+
+Cook from a clear table. A pasted link becomes a screen where the ingredient and the step share a row, and the servings control rewrites every quantity. The phone app is Expo. The recipe engine is TypeScript.
+
+</td>
+</tr>
+<tr>
+<td>
+
+### GetBeezy
+
+Employers meet candidates without the phone number sitting in the open. Search by trade, including the Greeklish spelling of a Greek word. Unlocking a person costs a credit. Registering a company requires a VAT number the EU registry recognizes. Web app in Next.js, API in Rust, data in Postgres.
+
+</td>
+<td width="300">
+<img src="assets/clean-recipes-home.png" alt="Clean Recipes: import a recipe, or continue one you started." width="280">
+</td>
+</tr>
+</table>
+
+## Already running
+
+| | |
 |---|---|
 | [Clan](https://github.com/LnLLabs/Clan) | Framework for web-based smart wallets on Cardano |
-| [KeyPactCCTooling](https://github.com/LnLLabs/KeyPactCCTooling) | Tooling for Keypact, post-quantum key infrastructure |
-| [genwealth-website](https://github.com/LnLLabs/genwealth-website) | Site for GenWealth, a non-custodial inheritance platform |
-| [GenWealthDocs](https://github.com/LnLLabs/GenWealthDocs) | Guides for GenWealth |
+| [KeyPactCCTooling](https://github.com/LnLLabs/KeyPactCCTooling) | Tooling for Keypact |
+| [GenWealth](https://github.com/LnLLabs/genwealth-website) | Non-custodial inheritance, with [the guides](https://github.com/LnLLabs/GenWealthDocs) |
 | [BroClanWallet](https://github.com/leo42/BroClanWallet) | The multisig wallet Clan grew out of |
-| Brothership Pool | Stake-pool infrastructure, 99.9%+ uptime |
-| CyLaw | Cited legal research for Cyprus law, at cylaw.lnllabs.io |
+| Brothership Pool | Stake pool, 27M+ ADA, 900+ delegators |
+| [CyLaw](https://cylaw.lnllabs.io) | Cited answers on Cyprus law |
 
-## Work with us
-
-Remote, EU timezone. Engagements run through RILUTA LIMITED in Cyprus.
-Start at [lnllabs.io](https://lnllabs.io/#contact).
+[lnllabs.io](https://lnllabs.io/#contact) · leo@lnllabs.io
